@@ -158,8 +158,8 @@
 |---|---|---|---|
 | Domínio oficial | `https://www.arfriclimatizacao.com.br` | `tracking.domain` | Sem barra final |
 | Google Ads ID | `AW-18416024511` | `tracking.googleAdsId` | Tag Global de Conversão |
-| Rótulo conversão WhatsApp | `AW-18416024511/gD9VCPnrk-ocEL_3uM1E` | `tracking.whatsappConversionLabel` | Disparo no clique WhatsApp |
-| Rótulo conversão Telefone | `AW-18416024511/x8QFCN7rk-ocEL_3uM1E` | `tracking.phoneConversionLabel` | Disparo no clique Telefone |
+| Rótulo conversão WhatsApp | `AW-18416024511/Z5ymCOb268MdEL_3uM1E` | `tracking.whatsappConversionLabel` | Disparo no clique WhatsApp |
+| Rótulo conversão Telefone | `AW-18416024511/g2yiCMjt68MdEL_3uM1E` | `tracking.phoneConversionLabel` | Disparo no clique Telefone |
 | Prefixo do protocolo OCT | `AF` | `tracking.octPrefix` | Gera protocolos `#AF-XXXX` para Supabase / Iara |
 
 > Toda mensagem de WhatsApp (`tracking.messages`) deve conter literalmente `"vim pelo site, gostaria de um atendimento"`.
