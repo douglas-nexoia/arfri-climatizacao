@@ -18,12 +18,12 @@
   const CHARSET = '23456789ABCDEFGHJKMNPQRSTUVWXYZ';
 
   const MESSAGES = {
-  "home": "Olá! Vim pelo site, gostaria de um atendimento para ar-condicionado em Indaiatuba, Salto ou Itu.",
+  "home": "Olá! Vim pelo site, gostaria de um atendimento para ar-condicionado em Indaiatuba.",
   "conserto": "Olá! Vim pelo site, gostaria de um atendimento para conserto de ar-condicionado.",
   "instalacao": "Olá! Vim pelo site, gostaria de um atendimento para instalação de ar-condicionado.",
   "higienizacao": "Olá! Vim pelo site, gostaria de um atendimento para limpeza e higienização de ar-condicionado.",
-  "pmoc": "Olá! Vim pelo site, gostaria de um atendimento para contrato de PMOC ou laudo técnico de ar-condicionado.",
-  "geladeira": "Olá! Vim pelo site, gostaria de um atendimento para conserto de Geladeira ou Freezer."
+  "pmoc": "Olá! Vim pelo site, gostaria de um atendimento para contrato de PMOC de ar-condicionado.",
+  "geladeira": "Olá! Vim pelo site, gostaria de um atendimento para conserto de Geladeira."
 };
   const ROUTE_SERVICE_MAP = {
   "/conserto-ar-condicionado": "conserto",
