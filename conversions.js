@@ -305,7 +305,7 @@
         const deviceSelected = selectedRadio ? selectedRadio.value : 'Aparelho';
         const svc = PILL_SERVICE_MAP[deviceSelected] || detectDefaultService();
 
-        let customMsg = 'Olá! Vim pelo site, gostaria de um atendimento. Meu nome é ' + name + ', resido em ' + neighborhood + ' e preciso de conserto/serviço para: ' + deviceSelected + '.';
+        let customMsg = 'Olá! Vim pelo site, gostaria de um atendimento. Meu nome é ' + name + ', resido em ' + neighborhood + ' e preciso de conserto para: ' + deviceSelected + '.';
         if (activeProtocol) {
           customMsg += ' [Protocolo: ' + activeProtocol + ']';
         }
